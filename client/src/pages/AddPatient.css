@@ -1,0 +1,116 @@
+/* Container */
+.patient-form-container {
+  max-width: 1000px; /* wider to fit table */
+  margin: 30px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 95%;
+}
+
+/* Heading */
+.patient-form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2a3f54;
+  font-size: 1.5rem;
+}
+
+/* Form Inputs */
+.patient-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.patient-form button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  background: #1abc9c;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.patient-form button:hover {
+  background: #16a085;
+}
+
+/* Messages */
+.message {
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+/* Table */
+.patient-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 0.9rem;
+  table-layout: fixed; /* distribute column width evenly */
+}
+
+.patient-table th,
+.patient-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+  word-wrap: break-word; /* wrap text inside cells */
+}
+
+.patient-table th {
+  background: #1abc9c;
+  color: white;
+}
+
+/* Delete Button */
+.patient-table button {
+  padding: 5px 10px;
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.patient-table button:hover {
+  background: #c0392b;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .patient-form-container {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .patient-table th,
+  .patient-table td {
+    font-size: 0.85rem;
+    padding: 8px;
+  }
+}
+
+@media (max-width: 768px) {
+  .patient-form-container {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .patient-table th,
+  .patient-table td {
+    font-size: 0.8rem;
+    padding: 6px;
+  }
+}

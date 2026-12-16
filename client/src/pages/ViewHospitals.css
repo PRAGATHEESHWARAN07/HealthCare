@@ -1,0 +1,58 @@
+.hospital-table-container {
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.back-btn {
+  background: #2a3f54;
+  color: #fff;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #1abc9c;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+.table-wrapper {
+  margin-top: 20px;
+  overflow-x: auto; /* Enables horizontal scroll on small screens */
+}
+
+.hospital-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px; /* Ensures table has some width */
+}
+
+.hospital-table th,
+.hospital-table td {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.hospital-table th {
+  background: #1abc9c;
+  color: white;
+}
+
+.hospital-table tr:nth-child(even) {
+  background: #f9f9f9;
+}
